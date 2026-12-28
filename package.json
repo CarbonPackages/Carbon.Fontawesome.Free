@@ -6,7 +6,7 @@
     "pipeline": "pnpm install; pnpm build"
   },
   "dependencies": {
-    "semver": "^7.8.5",
+    "semver": "^7.8.6",
     "ts-deepmerge": "^8.0.0",
     "websql": "^2.0.3",
     "yaml": "^2.9.1"
